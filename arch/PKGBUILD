@@ -1,6 +1,6 @@
 # Maintainer: voidy <voidy@local>
 pkgname=seanime-denshi-client
-pkgver=3.10.4
+pkgver=3.10.5
 pkgrel=1
 pkgdesc="Desktop client for Seanime anime/manga media server (remote client edition)"
 arch=('x86_64')
